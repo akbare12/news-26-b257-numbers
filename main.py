@@ -33,7 +33,6 @@ def main():
         raise SystemExit("entry.png missing next to main.py; run gen.py first")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "out")
     os.makedirs(out_dir, exist_ok=True)
-    os.chmod(out_dir, 0o755)
     dst = os.path.join(out_dir, "entry.png")
     shutil.copyfile(src, dst)
     os.chmod(dst, 0o644)
